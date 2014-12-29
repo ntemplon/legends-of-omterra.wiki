@@ -5,9 +5,9 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 
 ## Game Rule Information
 
-| Level | Damage | Fort | Ref | Will | Special | Maneuvers (1st/2nd/3rd/4th) |
-| :---- | :--------------- | :------------ | :--------- | :------- | :------ | :-------- |
-|       |                  |               |            |          |         |  |  |
+| Level | Damage | Fort | Ref  | Will | Special    | Maneuvers |
+| :---- | :----- | :--- | :--- | :--- | :--------- | :-------- |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
 
 
 #Test
