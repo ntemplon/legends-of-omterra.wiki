@@ -4,7 +4,7 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 **Role:** Champions are strong warriors, who demonstrate their prowess on the battlefield with their heavy armor and intense training.
 
 ## Game Rule Information
-[The Champion]
+
 | Level | Dmg Mult | Fort | Ref  | Will | Special         | Maneuvers |
 | :---- | :------- | :--- | :--- | :--- | :---------      | :-------- |
 | 1     | +5%      | +10% | +0%  | +10% | Bonus Feat      | 1/0/0/0   |
@@ -27,6 +27,7 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 | 18    | +210%  | +55% | +27% | +55% |                 | 4/3/1/1   |
 | 19    | +230%  | +57% | +28% | +57% |                 | 4/3/2/1   |
 | 20    | +250%  | +60% | +30% | +60% | Bonus Feat      | 4/3/2/1   |
+[The Champion]
 
 ## Class Features
 **Hit Points:** 
