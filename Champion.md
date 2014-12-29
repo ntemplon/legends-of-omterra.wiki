@@ -34,3 +34,6 @@ Champions gain 6 + CON hit points per level, and start with 20 + 2 * CON hit poi
 
 **Skills:** 
 Champions gain 2 + INT skill points per level, and start with four times that amount at first level.  A Champion's class skills are: **under construction**
+
+**Weapon and Armor Proficiency:**
+Champions are proficient with swords, heavy armor, and shields.
