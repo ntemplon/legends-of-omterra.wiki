@@ -8,11 +8,19 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 | Level | Damage | Fort | Ref  | Will | Special    | Maneuvers |
 | :---- | :----- | :--- | :--- | :--- | :--------- | :-------- |
 | 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
-
-
-#Test
-| Left-Aligned  | Center Aligned  | Right Aligned |
-| :------------ |:---------------:| -----:|
-| col 3 is      | some wordy text | $1600 |
-| col 2 is      | centered        |   $12 |
-| zebra stripes | are neat        |    $1 |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
+| 1     | +5%    | +10% | +5%  | +5%  | Bonus Feat | 1/0/0/0   |
