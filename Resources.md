@@ -114,7 +114,7 @@ The classes receive mana as follows:
 | 14           | 67            |
 | 15+          | 74            |
 
-* The governing attributes are:
+ *The governing attributes are:
 * **Intelligence:** Archer, Berserker, Champion, Magus, Ninja, Prowler, Warlock
 * **Willpower:** Priest, Shaman, Templar
 * **Charisma:** Mindweaver, Sorcerer
