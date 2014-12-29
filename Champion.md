@@ -4,3 +4,5 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 **Role:** Champions are strong warriors, who demonstrate their prowess on the battlefield with their heavy armor and intense training.
 
 ## Game Rule Information
+| Level | Bonus Damage (%) | Fortitude (%) | Reflex (%) | Will (%) | Special | Maneuvers ||||
+|       |                  |               |            |          |         | 1st | 2nd | 3rd | 4th |
