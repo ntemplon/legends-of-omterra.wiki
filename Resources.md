@@ -7,7 +7,7 @@ Health represents how tough a character is.  When a character takes damage, they
 Each class receives a set amount of hit points per level, as well as additional hit points for a high Constitution score.  See each class's description for details.
 
 ### Stamina
-Stamina represents how much a character can physically exert him or herself.  It is used as a resource by combat maneuvers and some feats.  It regenerates rapidly both in and out of combat, and is therefore usually managed on a turn-by-turn basis.  The tables below show how much base and bonus stamina a character receives.
+Stamina represents how much a character can physically exert him or herself.  It is used as a resource by combat maneuvers and some feats.  It regenerates rapidly both in and out of combat, and is therefore usually managed on a turn-by-turn basis.  The tables below show how much base and bonus Stamina a character receives.
 
 **Base Stamina**
 
@@ -34,8 +34,8 @@ Stamina represents how much a character can physically exert him or herself.  It
 | 19    | 14      | 46       | 74   | 96        |
 | 20    | 16      | 48       | 78   | 100       |
 
-The classes receive stamina as follows:
-* **Minimal:** Magus, Mindweaver, Shaman, Sorcerer, Priest
+The classes receive Stamina as follows:
+* **Minimal:** Magus, Mindweaver, Priest, Shaman, Sorcerer
 * **Moderate:** Archer, Ninja, Prowler, Warlock
 * **High:** Champion, Templar
 * **Extensive:** Berserker
@@ -61,7 +61,7 @@ The classes receive stamina as follows:
 | 15+          | 74            |
 
 ### Mana
-Mana represents how much magical energy a character can channel, and is the primary resource for magical spells.  It regenerates slowly both in and out of combat, and therefore is usually managed on an encounter-by-encounter basis.  The tables below show how much mana a character will receive.
+Mana represents how much magical energy a character can channel, and is the primary resource for magical spells.  It regenerates slowly both in and out of combat, and therefore is usually managed on an encounter-by-encounter basis.  The tables below show how much Mana a character will receive.
 
 **Base Mana**
 
@@ -88,7 +88,7 @@ Mana represents how much magical energy a character can channel, and is the prim
 | 19    | 14      | 46       | 74   | 96        |
 | 20    | 16      | 48       | 78   | 100       |
 
-The classes receive mana as follows:
+The classes receive Mana as follows:
 * **Minimal:** Archer, Berserker, Champion, Ninja, Prowler, Warlock
 * **Moderate:** Mindweaver, Shaman, Templar
 * **High:** Magus, Priest
@@ -114,15 +114,15 @@ The classes receive mana as follows:
 | 14           | 67            |
 | 15+          | 74            |
 
- *The governing attributes are:
+ *The governing attributes for Mana are:
 * **Intelligence:** Archer, Berserker, Champion, Magus, Ninja, Prowler, Warlock
 * **Willpower:** Priest, Shaman, Templar
 * **Charisma:** Mindweaver, Sorcerer
 
 ### Aether
-Aether represents how much metamagic energy a character access from the Aether, and is the primary resource for magical spells.  It does not regenerate except when resting at a tavern or rest shrine, and therefore is usually managed on an mission-by-mission basis.  The tables below show how much aether a character will receive.
+Aether represents how much metamagic energy a character access from the Aether, and is the primary resource for magical spells.  It does not regenerate except when resting at a tavern or rest shrine, and therefore is usually managed on an mission-by-mission basis.  The tables below show how much Aether a character will receive.
 
-**Base Mana**
+**Base Aether**
 
 | Level | Minimal | Moderate | High | Extensive |
 | :---- | :------ | :------- | :--- | :-------- |
@@ -147,33 +147,32 @@ Aether represents how much metamagic energy a character access from the Aether, 
 | 19    | 41      | 133      | 216  | 233       |
 | 20    | 48      | 144      | 232  | 249       |
 
-The classes receive aether as follows:
-* **Minimal:** 
-* **Moderate:** 
-* **High:** 
-* **Extensive:** 
+The classes receive Aether as follows:
+* **Minimal:** Archer, Champion, Magus, Priest, Sorcerer, Templar
+* **Moderate:** Berserker, Ninja, Prowler
+* **High:** Shaman, Warlock
+* **Extensive:** Mindweaver
 
-**Bonus Mana**
+**Bonus Aether**
 
-| Governing Attribute* | Bonus Mana |
+| Governing Attribute* | Bonus Aether |
 | :----------- | :------------ |
 | 1            | 1             |
-| 2            | 2             |
-| 3            | 3             |
-| 4            | 6             |
-| 5            | 9             |
-| 6            | 14            |
-| 7            | 20            |
-| 8            | 27            |
-| 9            | 36            |
-| 10           | 41            |
-| 11           | 46            |
-| 12           | 54            |
-| 13           | 63            |
-| 14           | 67            |
-| 15+          | 74            |
+| 2            | 4             |
+| 3            | 9             |
+| 4            | 16            |
+| 5            | 26            |
+| 6            | 40            |
+| 7            | 58            |
+| 8            | 80            |
+| 9            | 107           |
+| 10           | 121           |
+| 11           | 136           |
+| 12           | 161           |
+| 13           | 188           |
+| 14           | 200           |
+| 15+          | 220           |
 
- *The governing attributes are:
-* **Intelligence:** Archer, Berserker, Champion, Magus, Ninja, Prowler, Warlock
-* **Willpower:** Priest, Shaman, Templar
-* **Charisma:** Mindweaver, Sorcerer
+ *The governing attributes for Aether are:
+* **Willpower:** Archer, Berserker, Champion, Magus, Priest, Shaman, Sorcerer, Templar
+* **Charisma:** Mindweaver, Ninja, Prowler, Warlock
