@@ -5,5 +5,6 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 
 ## Game Rule Information
 [The Champion]
-| Level | Bonus Damage (%) | Fortitude (%) | Reflex (%) | Will (%) | Special | Maneuvers ||||
+| Level | Bonus Damage (%) | Fortitude (%) | Reflex (%) | Will (%) | Special | Maneuvers |    |    |    |
+| :---- | :--------------- | :------------ | :--------- | :------- | :------ | :-------- | :- | :- | :- |
 |       |                  |               |            |          |         | 1st | 2nd | 3rd | 4th |
