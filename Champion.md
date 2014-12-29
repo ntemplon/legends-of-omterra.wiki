@@ -7,7 +7,7 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 
 | Level | Bonus Damage | Fortitude | Reflex | Will | Special | Maneuvers |
 | :---- | :--------------- | :------------ | :--------- | :------- | :------ | :-------- |
-|       |                  |               |            |          |         | 1st |
+|       |                  |               |            |          |         | 1st | 2nd |
 
 
 #Test
