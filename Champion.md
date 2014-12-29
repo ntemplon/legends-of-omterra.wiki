@@ -37,3 +37,10 @@ Champions gain 2 + INT skill points per level, and start with four times that am
 
 **Weapon and Armor Proficiency:**
 Champions are proficient with swords, heavy armor, and shields.
+
+**Bonus Feats:**
+At 1st, 4th, 8th, 12th, 16th, and 20th level, Champions receive a bonus feat with no restrictions.
+
+**Combat Maneuvers:**
+
+**Rallying Aura:** Starting at 2nd level, Champions exude an aura of confidence around them, driving them and their comrades to fight harder.  All allies within 30 feet do an additional 5% damage with all weapons.
