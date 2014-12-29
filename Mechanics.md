@@ -7,3 +7,4 @@ One action that a character can perform during his or her turn is to perform  a 
 ((100% + Damage Multiplier) / (100% + Armor Multiplier)) * Weapon Damage
 
 # Out of Combat
+Out of combat, the game proceeds in real time, although it can be paused if playing single player.
