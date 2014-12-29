@@ -118,3 +118,62 @@ The classes receive mana as follows:
 * **Intelligence:** Archer, Berserker, Champion, Magus, Ninja, Prowler, Warlock
 * **Willpower:** Priest, Shaman, Templar
 * **Charisma:** Mindweaver, Sorcerer
+
+### Aether
+Aether represents how much metamagic energy a character access from the Aether, and is the primary resource for magical spells.  It does not regenerate except when resting at a tavern or rest shrine, and therefore is usually managed on an mission-by-mission basis.  The tables below show how much aether a character will receive.
+
+**Base Mana**
+
+| Level | Minimal | Moderate | High | Extensive |
+| :---- | :------ | :------- | :--- | :-------- |
+| 1     | 0       | 1        | 2    | 3         |
+| 2     | 0       | 2        | 4    | 5         |
+| 3     | 0       | 4        | 7    | 8         |
+| 4     | 0       | 5        | 11   | 14        |
+| 5     | 0       | 6        | 16   | 19        |
+| 6     | 1       | 9        | 24   | 29        |
+| 7     | 1       | 14       | 33   | 37        |
+| 8     | 1       | 17       | 44   | 51        |
+| 9     | 1       | 22       | 56   | 63        |
+| 10    | 4       | 29       | 72   | 81        |
+| 11    | 4       | 34       | 88   | 97        |
+| 12    | 9       | 41       | 104  | 115       |
+| 13    | 9       | 50       | 120  | 131       |
+| 14    | 10      | 57       | 136  | 149       |
+| 15    | 17      | 67       | 152  | 165       |
+| 16    | 20      | 81       | 168  | 183       |
+| 17    | 25      | 95       | 184  | 199       |
+| 18    | 26      | 113      | 200  | 217       |
+| 19    | 41      | 133      | 216  | 233       |
+| 20    | 48      | 144      | 232  | 249       |
+
+The classes receive aether as follows:
+* **Minimal:** 
+* **Moderate:** 
+* **High:** 
+* **Extensive:** 
+
+**Bonus Mana**
+
+| Governing Attribute* | Bonus Mana |
+| :----------- | :------------ |
+| 1            | 1             |
+| 2            | 2             |
+| 3            | 3             |
+| 4            | 6             |
+| 5            | 9             |
+| 6            | 14            |
+| 7            | 20            |
+| 8            | 27            |
+| 9            | 36            |
+| 10           | 41            |
+| 11           | 46            |
+| 12           | 54            |
+| 13           | 63            |
+| 14           | 67            |
+| 15+          | 74            |
+
+ *The governing attributes are:
+* **Intelligence:** Archer, Berserker, Champion, Magus, Ninja, Prowler, Warlock
+* **Willpower:** Priest, Shaman, Templar
+* **Charisma:** Mindweaver, Sorcerer
