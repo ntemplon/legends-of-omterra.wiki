@@ -30,7 +30,7 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 
 ## Abilities
 **Hit Points**
-Champions gain 6 + CON hit points per level, and start with 20 + 2 * CON hit points at first level.
+;Champions gain 6 + CON hit points per level, and start with 20 + 2 * CON hit points at first level.
 
 **Skills**
-Champions gain 2 + INT skill points per level, and start with four times that amount at first level.  A Champion's class skills are: **under construction**
+;Champions gain 2 + INT skill points per level, and start with four times that amount at first level.  A Champion's class skills are: **under construction**
