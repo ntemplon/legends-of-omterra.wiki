@@ -23,5 +23,21 @@ Stamina represents how much a character can physically exert him or herself.  It
 | 8     | 1       | 8        | 19   | 22        |
 | 9     | 1       | 10       | 24   | 27        |
 | 10    | 2       | 12       | 30   | 33        |
+| 11    | 2       | 14       | 35   | 39        |
+| 12    | 4       | 16       | 41   | 45        |
+| 13    | 4       | 19       | 46   | 50        |
+| 14    | 4       | 22       | 51   | 56        |
+| 15    | 7       | 25       | 56   | 61        |
+| 16    | 8       | 30       | 61   | 66        |
+| 17    | 9       | 34       | 65   | 71        |
+| 18    | 9       | 40       | 70   | 75        |
+| 19    | 14      | 46       | 74   | 80        |
+| 20    | 16      | 48       | 78   | 83        |
+
+The classes receive stamina as follows:
+* **Minimal:** Magus, Mindweaver, Shaman, Sorcerer, Priest
+* **Moderate:** Archer, Ninja, Prowler, Warlock
+* **High:** Champion, Templar
+* **Extensive:** Berserker
 
 **Bonus Stamina**
