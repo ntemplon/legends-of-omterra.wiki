@@ -36,11 +36,11 @@ Each point of Charisma increases the chance of success of Bluff, Diplomacy, Inti
 ## Secondary Attributes
 Secondary Attributes are attributes that are derived from primary attributes or other means.
 
+### Attack Bonus (AB)
+Base Attack Bonus is the extra damage dealt by martial weapons.  Base Attack Bonuses are provided through the character's Class, Strength or Dexterity score (depending on the weapon), the weapon used, etc.
+
 ### Armor Class (AC)
 Armor Class is the resistance to physical weapons, both melee and ranged.  Armor Class bonuses are provided through the character's Dexterity score, armor worn, and other items.
-
-### Base Attack Bonus (BAB)
-Base Attack Bonus is the extra damage dealt by martial weapons.  Base Attack Bonuses are provided through the character's Class, Strength or Dexterity score (depending on the weapon), the weapon used, etc.
 
 ### Spell Power (SP)
 Spell Power governs the power of spells.  Each level in a spellcasting class grants one spell power, although bonuses can come from other areas, such as items.
