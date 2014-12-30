@@ -4,17 +4,17 @@
 The primary attributes in _Legends of Omterrra_ are Strength, Dexterity, Constitution, Intelligence, Willpower, and Charisma.  A score in a primary attribute of 0 is neutral; a negative score is a penalty and a positive score is a bonus.  The bonus or penalty from an attribute is equal to the score of the attribute.
 
 ### Strength (STR)
-Strength affects the damage dealt by weapons.  For each point of strength, the character's damage multiplier with melee weapons increases by 5%.  Damage with one handed melee weapons (Swords) and bows is increased by the Strength, and damage with two handed melee weapons is increased by one and a half times the Strength.
+Strength affects the damage dealt by weapons.  For each point of strength, the character's damage multiplier with melee weapons increases by 5.  Damage with one handed melee weapons (Swords) and bows is increased by the Strength, and damage with two handed melee weapons is increased by one and a half times the Strength.
 
 A character's Strength does not govern any skills.
 
 ### Dexterity (DEX)
-Dexterity affects the ability of a character to dodge blows and damage dealt by ranged weapons.  Each point in dexterity increases the character's armor modifier and damage modifier for bows by 5%.  Each point in dexterity also increases the character's reflex score by 5%.
+Dexterity affects the ability of a character to dodge blows and damage dealt by ranged weapons.  Each point in dexterity increases the character's Armor Class and Attack Bonus for bows by 5.  Each point in dexterity also increases the character's reflex score by 5.
 
 Each point of Dexterity increases the chance of success for Disable Device, Lockpicking, and Stealth by 5%.
 
 ### Constitution (CON)
-Constitution affects the health and resistance of a character.  Each point of Constitution increases the amount of health gained by a character at level up by 1 and increases the character's fortitude score by 5%.
+Constitution affects the health and resistance of a character.  Each point of Constitution increases the amount of health gained by a character at level up by 1 and increases the character's Fortitude by 5.
 
 A character's Constitution does not govern any skills.
 
@@ -23,8 +23,8 @@ Intelligence affects a character's skill points.  Each point of Intelligence inc
 
 Each point of Intelligence increases the chance of success for Craft, Perception, and Spellcraft by 5%.
 
-### Willpower (WIL)
-Willpower affects a character's resistance to mental attacks.  Each point of Wisdom increases the character's Will score by 5%.  Wisdom also governs the spellcasting of some classes.
+### Wisdom (WIS)
+Wisdom affects a character's resistance to mental attacks.  Each point of Wisdom increases the character's Will by 5.  Wisdom also governs the spellcasting of some classes.
 
 Each point of Wisdom increases the chance of success for Heal and Sense Motive by 5%.
 
