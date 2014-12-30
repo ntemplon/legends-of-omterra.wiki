@@ -44,3 +44,6 @@ Armor Class is the resistance to physical weapons, both melee and ranged.  Armor
 
 ### Spell Power (SP)
 Spell Power governs the power of spells.  Each level in a spellcasting class grants one spell power, although bonuses can come from other areas, such as items.
+
+### Spell Resistance (SR)
+Spell Resistance is the resistance to spells.  Spell Resistance comes from some items, and is an intrinsic property of many monsters.
