@@ -11,4 +11,4 @@ Dwarfs gain +1 Constitution and +1 Strength, but suffer a -1 Charisma penalty.
 Elves gain +1 Dexterity and +1 Wisdom, but suffer a -1 Strength penalty.
 
 ### Goblins
-Goblins gain +1 Dexterity and Charisma, but suffer a -1 Wisdom Penalty.
+Goblins gain +1 Dexterity and +1 Charisma, but suffer a -1 Wisdom Penalty.
