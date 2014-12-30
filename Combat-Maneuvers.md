@@ -2,8 +2,11 @@
 
 ### Power Stance
 _Level:_ 1
+
 _Cost:_ 5 Stamina / Attack
+
 _Type:_ Stance
+
 _Effect:_
 While in this stance, attacks do additional damage equal to one have the the character's Strength score, and stamina does not naturally regenerate.
 
