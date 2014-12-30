@@ -5,7 +5,7 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 
 ## Game Rule Information
 
-| Level | BAB      | Fort | Ref  | Will | Special         | Maneuvers |
+| Level | Attack Bonus | Fort | Ref  | Will | Special         | Maneuvers |
 | :---- | :------- | :--- | :--- | :--- | :---------      | :-------- |
 | 1     | +5%      | +10% | +0%  | +10% | Bonus Feat      | 1/0/0/0   |
 | 2     | +10%     | +13% | +2%  | +13% | _Rallying Aura_ | 1/0/0/0   |
