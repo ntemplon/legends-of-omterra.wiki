@@ -37,7 +37,7 @@ Stamina represents how much a character can physically exert him or herself.  It
 The classes receive Stamina as follows:
 * **Minimal:** Magus, Mindweaver, Priest, Shaman, Sorcerer
 * **Moderate:** Archer, Ninja, Prowler, Warlock
-* **High:** Champion, Templar
+* **High:** [[Champion]], Templar
 * **Extensive:** Berserker
 
 **Bonus Stamina**
@@ -89,7 +89,7 @@ Mana represents how much magical energy a character can channel, and is the prim
 | 20    | 16      | 48       | 78   | 100       |
 
 The classes receive Mana as follows:
-* **Minimal:** Archer, Berserker, Champion, Ninja, Prowler, Warlock
+* **Minimal:** Archer, Berserker, [[Champion]], Ninja, Prowler, Warlock
 * **Moderate:** Mindweaver, Shaman, Templar
 * **High:** Magus, Priest
 * **Extensive:** Sorcerer
@@ -115,7 +115,7 @@ The classes receive Mana as follows:
 | 15+          | 74            |
 
  *The governing attributes for Mana are:
-* **Intelligence:** Archer, Berserker, Champion, Magus, Ninja, Prowler, Warlock
+* **Intelligence:** Archer, Berserker, [[Champion]], Magus, Ninja, Prowler, Warlock
 * **Wisdom:** Priest, Shaman, Templar
 * **Charisma:** Mindweaver, Sorcerer
 
@@ -148,7 +148,7 @@ Aether represents how much metamagic energy a character access from the Aether, 
 | 20    | 48      | 144      | 232  | 249       |
 
 The classes receive Aether as follows:
-* **Minimal:** Archer, Champion, Magus, Priest, Sorcerer, Templar
+* **Minimal:** Archer, [[Champion]], Magus, Priest, Sorcerer, Templar
 * **Moderate:** Berserker, Ninja, Prowler
 * **High:** Shaman, Warlock
 * **Extensive:** Mindweaver
@@ -174,5 +174,5 @@ The classes receive Aether as follows:
 | 15+          | 220           |
 
  *The governing attributes for Aether are:
-* **Wisdom:** Archer, Berserker, Champion, Magus, Priest, Shaman, Sorcerer, Templar
+* **Wisdom:** Archer, Berserker, [[Champion]], Magus, Priest, Shaman, Sorcerer, Templar
 * **Charisma:** Mindweaver, Ninja, Prowler, Warlock
