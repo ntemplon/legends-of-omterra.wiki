@@ -21,7 +21,7 @@ A character's Constitution does not govern any skills.
 ### Intelligence
 Intelligence affects a character's skill points.  Each point of Intelligence increases the amount of skill points gained at level up by 1.  Intelligence also governs the spellcasting of some classes.
 
-Each point of Intelligence increases the chance of success for Craft and Perception by 5%.
+Each point of Intelligence increases the chance of success for Craft, Perception, and Spellcraft by 5%.
 
 ### Willpower
 Willpower affects a character's resistance to mental attacks.  Each point of Wisdom increases the character's Will score by 5%.  Wisdom also governs the spellcasting of some classes.
