@@ -1,5 +1,7 @@
 # Combat Maneuvers
 
+## Level 1
+
 ### Power Stance
 _Level:_ 1
 
