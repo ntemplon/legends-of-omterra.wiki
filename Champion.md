@@ -42,12 +42,12 @@ Champions are proficient with [[swords|Weapons#Swords]], heavy armor, and shield
 At 1st, 4th, 8th, 12th, 16th, and 20th level, Champions receive a bonus feat with no restrictions.
 
 **Combat Maneuvers:**
-Champions can use combat maneuvers to help them defeat their enemies.  These are drawn from the Champion combat maneuver list, which can be found at the bottom of the page.  He can use any known combat maneuver at any time, provided that he has the resources for it.
+Champions can use [[combat maneuvers|Combat Maneuvers]] to help them defeat their enemies.  These are drawn from the [[Champion combat maneuver list|Champion#Champion Combat Maneuvers]], which can be found at the bottom of the page.  He can use any known combat maneuver at any time, provided that he has the resources for it.
 
 A champion can only know a certain number of combat maneuvers at a time, given by the table above.  At the levels where the number of known combat maneuvers for a given level increases, a champion may select another combat maneuver from the list of the appropriate level.
 
 **Rallying Aura:**
-Starting at 2nd level, Champions exude an aura of confidence around them, driving them and their comrades to fight harder.  All allies within 30 feet do an additional 5% damage with all weapons.
+Starting at 2nd level, Champions exude an aura of confidence around them, driving them and their comrades to fight harder.  All allies within 30 feet gain an additional 5 attack bonus with all weapons.
 
 ## Champion Combat Maneuvers
 **1st Level**
