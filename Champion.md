@@ -29,8 +29,8 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 | 20    | 250      | 60   | 30   | 60   | Bonus Feat      | 4/3/2/1   |
 
 ## Class Features
-**Hit Points:** 
-Champions gain 6 + CON hit points per level, and start with 20 + 2 * CON hit points at first level.
+**Resources:** 
+Champions gain 6 + CON hit points per level, and start with 20 + 2 * CON hit points at first level.  They gain [[Stamina]] at a high rate, and Mana and Aether at a minimal rate.
 
 **Skills:** 
 Champions gain 0 + INT skill points per level, and start with four times that amount at first level.  A Champion's class skills are Intimidate, Perception, and Use Magic Device.
@@ -42,5 +42,7 @@ Champions are proficient with swords, heavy armor, and shields.
 At 1st, 4th, 8th, 12th, 16th, and 20th level, Champions receive a bonus feat with no restrictions.
 
 **Combat Maneuvers:**
+Champions can use combat maneuvers
 
-**Rallying Aura:** Starting at 2nd level, Champions exude an aura of confidence around them, driving them and their comrades to fight harder.  All allies within 30 feet do an additional 5% damage with all weapons.
+**Rallying Aura:**
+Starting at 2nd level, Champions exude an aura of confidence around them, driving them and their comrades to fight harder.  All allies within 30 feet do an additional 5% damage with all weapons.
