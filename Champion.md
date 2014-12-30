@@ -33,10 +33,10 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 Champions gain 6 + CON [[Hit Points|Resources#Hit Points]] per level, and start with 20 + 2 * CON hit points at first level.  They gain [[Stamina|Resources#Stamina]] at a high rate, and [[Mana|Resources#Mana]] and [[Aether|Resources#Aether]] at a minimal rate.
 
 **Skills:** 
-Champions gain 0 + INT skill points per level, and start with four times that amount at first level.  A Champion's class skills are Intimidate, Perception, and Use Magic Device.
+Champions gain 0 + INT skill points per level, and start with four times that amount at first level.  A Champion's class skills are [[Intimidate|Skills]], [[Perception|Skills]], and [[Use Magic Device|Skills]].
 
 **Weapon and Armor Proficiency:**
-Champions are proficient with swords, heavy armor, and shields.
+Champions are proficient with [[swords|Weapons#Swords]], heavy armor, and shields.
 
 **Bonus Feats:**
 At 1st, 4th, 8th, 12th, 16th, and 20th level, Champions receive a bonus feat with no restrictions.
