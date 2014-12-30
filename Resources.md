@@ -116,7 +116,7 @@ The classes receive Mana as follows:
 
  *The governing attributes for Mana are:
 * **Intelligence:** Archer, Berserker, Champion, Magus, Ninja, Prowler, Warlock
-* **Willpower:** Priest, Shaman, Templar
+* **Wisdom:** Priest, Shaman, Templar
 * **Charisma:** Mindweaver, Sorcerer
 
 ### Aether
@@ -174,5 +174,5 @@ The classes receive Aether as follows:
 | 15+          | 220           |
 
  *The governing attributes for Aether are:
-* **Willpower:** Archer, Berserker, Champion, Magus, Priest, Shaman, Sorcerer, Templar
+* **Wisdom:** Archer, Berserker, Champion, Magus, Priest, Shaman, Sorcerer, Templar
 * **Charisma:** Mindweaver, Ninja, Prowler, Warlock
