@@ -19,7 +19,7 @@ _Effect:_
 Targets within the area take 2 * Spell Power fire damage (maximum 10).  Targets who succeed on their reflex save take half damage, rounded down (minimum 1).
 
 ### Cure Wounds, Minor
-_Level:_ Magus 1
+_Level:_ Priest 1
 
 _School:_ Elemancy [Healing]
 
