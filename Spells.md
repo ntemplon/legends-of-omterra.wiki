@@ -66,6 +66,27 @@ _Cost:_ 1 Mana per Missile
 _Effect:_
 A missile of force erupts from the caster's hand, dealing 3 points of damage.  For each 2 Spell Power above 1,an additional missile is cast (max 5 missiles at 9 Spell Power).
 
+### Summon Dog
+_Level:_ [[Magus]] 1
+
+_School:_ Summoning
+
+_Range:_ 25 feet
+
+_Duration:_ (Spell Power) Rounds
+
+_Cost:_ 1 Mana
+
+_Effect:_
+This spell summons an extraplanar dog, which appears immediately after casting.  It appears where the spell is cast and acts immediately.  The creature behaves as if it were a member of the party under the control of the summoning player.
+
+### Summon Hawk
+_Level:_ [[Magus]] 1
+
+_Cost:_ 1 Mana
+
+_Effect:_ As [[_Summon Dog|Spells#summon dog]], but summons an extraplanar Hawk instead.
+
 ## Level 2
 
 
