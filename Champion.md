@@ -30,19 +30,19 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 
 ## Class Features
 **Resources:** 
-Champions gain 6 + CON [[Hit Points|Resources#Hit Points]] per level, and start with 20 + 2 * CON hit points at first level.  They gain [[Stamina|Resources#Stamina]] at a high rate, and [[Mana|Resources#Mana]] and [[Aether|Resources#Aether]] at a minimal rate.
+Champions gain 6 + CON [[Hit Points|Resources#hit points]] per level, and start with 20 + 2 * CON hit points at first level.  They gain [[Stamina|Resources#stamina]] at a high rate, and [[Mana|Resources#mana]] and [[Aether|Resources#aether]] at a minimal rate.
 
 **Skills:** 
 Champions gain 0 + INT skill points per level, and start with four times that amount at first level.  A Champion's class skills are [[Intimidate|Skills]], [[Perception|Skills]], and [[Use Magic Device|Skills]].
 
 **Weapon and Armor Proficiency:**
-Champions are proficient with [[swords|Weapons#Swords]], heavy armor, and shields.
+Champions are proficient with [[swords|Weapons#swords]], heavy armor, and shields.
 
 **Bonus Feats:**
 At 1st, 4th, 8th, 12th, 16th, and 20th level, Champions receive a bonus feat with no restrictions.
 
 **Combat Maneuvers:**
-Champions can use [[combat maneuvers|Combat Maneuvers]] to help them defeat their enemies.  These are drawn from the [[Champion combat maneuver list|Champion#Champion Combat Maneuvers]], which can be found at the bottom of the page.  He can use any known combat maneuver at any time, provided that he has the resources for it.
+Champions can use [[combat maneuvers|Combat Maneuvers]] to help them defeat their enemies.  These are drawn from the [[Champion combat maneuver list|Champion#champion combat maneuvers]], which can be found at the bottom of the page.  He can use any known combat maneuver at any time, provided that he has the resources for it.
 
 A champion can only know a certain number of combat maneuvers at a time, given by the table above.  At the levels where the number of known combat maneuvers for a given level increases, a champion may select another combat maneuver from the list of the appropriate level.
 
@@ -51,8 +51,8 @@ Starting at 2nd level, Champions exude an aura of confidence around them, drivin
 
 ## Champion Combat Maneuvers
 **1st Level**
-* [[Defensive Stance|Combat Maneuvers#Defensive Stance]]
-* [[Power Stance|Combat Maneuvers#Power Stance]]
+* [[Defensive Stance|Combat Maneuvers#defensive stance]]
+* [[Power Stance|Combat Maneuvers#power stance]]
 
 **2nd Level**
 
