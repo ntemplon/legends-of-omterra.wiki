@@ -51,6 +51,7 @@ Starting at 2nd level, Champions exude an aura of confidence around them, drivin
 
 ## Champion Combat Maneuvers
 **1st Level**
+* [[Defensive Stance|Combat Maneuvers#Defensive Stance]]
 * [[Power Stance|Combat Maneuvers#Power Stance]]
 
 **2nd Level**
