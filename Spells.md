@@ -50,6 +50,22 @@ _Cost:_ 1 Mana
 _Effect:_
 The caster leaps to a point within the range, ignoring collision along the way.  The effect can leap over cliffs, chasms, and walls, even when it might defy logic.
 
+### Magic Missile
+_Level:_ Magus 1
+
+_School:_ Invocation [Force]
+
+_Range:_ 50 feet
+
+_Target:_ Single Entity
+
+_Duration:_ Instantaneous
+
+_Cost:_ 1 Mana per Missile
+
+_Effect:_
+A missile of force erupts from the caster's hand, dealing 3 points of damage.  For each 2 Spell Power above 1,an additional missile is cast (max 5 missiles at 9 Spell Power).
+
 ## Level 2
 
 
