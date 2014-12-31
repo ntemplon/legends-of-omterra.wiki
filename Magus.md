@@ -43,6 +43,17 @@ Magi can use [[spells|Spells]] to help them defeat their enemies.  These are dra
 
 A magus can only prepare a certain number of spells at a time, given by the table above.  A magus knows all spells of any level for which he can prepare a spell, but which spells he prepares can be changed at a tavern (but not a rest shrine).
 
+**Specialization:** 
+A magus must specialize in one of the five schools of arcane magic: Abjuration, Elemancy, Invocation, Summoning, and Transmutation.  A magus must also give up one of the five schools.  A magus casts spells from his chosen school with +1 Spell Power, but cannot learn, prepare, or use scrolls of spells from the school that he has given up.
+
+**Improved Specialist:** 
+At level 5, a magus gains an additional ability based on his specialty school.
+* _Abjuration:_ 
+* _Elemancy:_ 
+* _Invocation:_ 
+* _Summoning:_ The duration of summoning spells is doubled.
+* _Transmutation:_ 
+
 ## Magus Spells
 **1st Level**
 
