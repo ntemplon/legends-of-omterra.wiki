@@ -54,5 +54,24 @@ The target regains health equal to 3 + Spell Power (maximum 8).  The target's he
 
 ## Level 8
 
+### Gravity Well
+_Level:_ Magus 8
+
+_School:_ Invocation
+
+_Range:_ 80 feet
+
+_Area:_ 15 foot radius spread
+
+_Duration:_ 5 rounds
+
+_Save:_ Reflex Negates
+
+_Cost:_ 15 Mana
+
+_Effect:_
+A _gravity well_ springs into existence at the target square, pulling all entities within 15 feet into it.  When the well springs into existence, all who succeed on Reflex saves do not move, unless they are standing on the target square.  In that case, the entity will be moved to the nearest open square.
+
+Entities who fail the reflex save become trapped in the gravity well.  Trapped entities are allowed no action except for a single Reflex Save per round to escape the well.  If they escape, they are placed at the nearest open square.  When the effect ends, all creatures still trapped are randomly place around the source location, in order of closest unoccupied square.
 
 ## Level 9
