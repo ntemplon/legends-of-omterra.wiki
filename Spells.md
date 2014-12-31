@@ -34,6 +34,24 @@ _Cost:_ 1 Mana
 _Effect:_
 The target regains health equal to 3 + Spell Power (maximum 8).  The target's health cannon be increased beyond its current maximum value using this spell.
 
+### Enfeeblement
+_Level:_ [[Magus]] 1
+
+_School:_ Elemancy
+
+_Range:_ 25 feet
+
+_Target:_ Single Entity
+
+_Duration:_ (5 * Spell Power) Rounds
+
+_Save:_ Fortitude Partial
+
+_Cost:_ 1 Mana
+
+_Effect:_
+The target's strength is reduced by 2.  If the target succeeds on a Fortitude save, the target's strength is only decreased by 1.
+
 ### Jump
 _Level:_ [[Magus]] 1
 
@@ -120,6 +138,22 @@ _Level:_ [[Magus]] 1
 _Cost:_ 1 Mana
 
 _Effect:_ As _[[Summon Dog|Spells#summon dog]]_, but summons an extraplanar Hawk instead.
+
+### Quicken
+_Level:_ [[Magus]] 1
+
+_School:_ Transmutation
+
+_Range:_ 25 feet
+
+_Target:_ Single Entity
+
+_Duration:_ (2 * Spell Power) Rounds
+
+_Cost:_ 1 Mana
+
+_Effect:_
+The target's speed increases by 30 feet per round for the duration of the spell.
 
 ## Level 2
 
