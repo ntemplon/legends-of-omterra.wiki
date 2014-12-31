@@ -34,6 +34,22 @@ _Cost:_ 1 Mana
 _Effect:_
 The target regains health equal to 3 + Spell Power (maximum 8).  The target's health cannon be increased beyond its current maximum value using this spell.
 
+### Jump
+_Level:_ Magus 1
+
+_School:_ Transmutation
+
+_Range:_ 15 feet
+
+_Target:_ Caster
+
+_Duration:_ Instantaneous
+
+_Cost:_ 1 Mana
+
+_Effect:_
+The caster leaps to a point within the range, ignoring collision along the way.  The effect can leap over cliffs, chasms, and walls, even when it might defy logic.
+
 ## Level 2
 
 
