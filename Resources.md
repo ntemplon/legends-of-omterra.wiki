@@ -101,7 +101,6 @@ The classes receive Mana as follows:
 
 Characters receive bonus maximum Mana and regenerate a percentage of their maximum Mana based on the score of their class's governing attribute. Regeneration occurs at the start of each turn while in combat, and every 5 seconds out of combat. While out of combat, regeneration occurs at twice the rate presented here.
 
-
 | Governing Attribute* | Bonus Mana | % Mana Regen |
 | :----------- | :------------ | :----- |
 | 0-           | 0             | 0      |
@@ -120,7 +119,6 @@ Characters receive bonus maximum Mana and regenerate a percentage of their maxim
 | 13           | 63            | 8.8   |
 | 14           | 67            | 9.4   |
 | 15+          | 74            | 10    |
-
 
  *The governing attributes for Mana are:
 * **Intelligence:** Archer, Berserker, [[Champion]], Magus, Ninja, Prowler, Warlock
@@ -162,6 +160,8 @@ The classes receive Aether as follows:
 * **Extensive:** Mindweaver
 
 **Bonus Aether**
+
+Characters receive bonus maximum Aether based on the score of their class's governing attribute.  Aether does not regenerate outside of taverns and rest shrines.
 
 | Governing Attribute* | Bonus Aether |
 | :----------- | :------------ |
