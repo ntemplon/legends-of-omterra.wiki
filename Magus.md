@@ -30,16 +30,16 @@ Masters of magic, Magi use the power of the arcane to control the battlefield an
 
 ## Class Features
 **Resources:** 
-Magi gain 3 + CON [[Hit Points|Resources#Hit Points]] per level, and start with 8 + 2 * CON hit points at first level.  They gain [[Mana|Resources#mana]] at a high rate, and [[Stamina|Resources#Stamina]] and [[Aether|Resources#Aether]] at a minimal rate.
+Magi gain 3 + CON [[Health|Resources#health]] per level, and start with 8 + 2 * CON helath at first level.  They gain [[Mana|Resources#mana]] at a high rate, and [[Stamina|Resources#stamina]] and [[Aether|Resources#aether]] at a minimal rate.
 
 **Skills:** 
 Magi gain 1 + INT skill points per level, and start with four times that amount at first level.  A Magus's class skills are [[Craft|Skills]], [[Diplomacy|Skills]], [[Perception|Skills]], [[Sense Motive|Skills]], [[Spellcraft|Skills]], and [[Use Magic Device|Skills]].
 
 **Weapon and Armor Proficiency:**
-Magi are proficient with [[staffs|Weapons#Staffs]] and robes, but not with any kind of armor or shield.
+Magi are proficient with [[staffs|Weapons#staffs]] and robes, but not with any kind of armor or shield.
 
 **Spells:**
-Magi can use [[spells|Spells]] to help them defeat their enemies.  These are drawn from the [[Magus spell list|Magus#Magus Spells]], which can be found at the bottom of the page.  He can use any prepared spell at any time, provided that he has the resources for it.
+Magi can use [[spells|Spells]] to help them defeat their enemies.  These are drawn from the [[Magus spell list|Magus#magus spells]], which can be found at the bottom of the page.  He can use any prepared spell at any time, provided that he has the resources for it.
 
 A magus can only prepare a certain number of spells at a time, given by the table above.  A magus knows all spells of any level for which he can prepare a spell, but which spells he prepares can be changed at a tavern (but not a rest shrine).
 
