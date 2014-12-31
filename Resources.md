@@ -103,10 +103,10 @@ Characters receive bonus maximum Mana and regenerate a percentage of their maxim
 
 
 | Governing Attribute* | Bonus Mana | % Mana Regen |
-
-
 | :----------- | :------------ | : --- |
 | 0-           | 0             | 1     |
+
+
 | 1            | 1             | 1.6   |
 | 2            | 2             | 2.2   |
 | 3            | 3             | 2.8   |
