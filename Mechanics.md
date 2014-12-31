@@ -6,6 +6,13 @@ One action that a character can perform during his or her turn is to perform  a 
 
 ((100 + Attack Bonus) / (100 + Armor Class)) * Weapon Damage
 
+### Saves
+The effects of some spells, traps, etc. allow for a save (either Fortitude, Reflex, or Will).  A character's chance of succeeding on such a save is given by:
+
+100% + (Save Bonus - Difficulty Class)%
+
+The maximum chance of success is 95%, and the minimum chance of success is 5%.
+
 ### Spells
 Many characters can cast spells by paying Mana or Aether, and these spells each follow their own mechanics.  However, Spell Resistance can reduce the damage.  The damage dealt by a spell is:
 
