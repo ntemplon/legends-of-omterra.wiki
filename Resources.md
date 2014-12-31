@@ -40,10 +40,13 @@ The classes receive Stamina as follows:
 * **High:** [[Champion]], Templar
 * **Extensive:** Berserker
 
-**Bonus Stamina**
+**Bonus Stamina and Stamina Regeneration**
+
+Characters receive bonus maximum stamina and regenerate a percentage of their maximum stamina based on their Constitution score. Regeneration occurs at the start of each turn while in combat, and every 5 seconds out of combat.
 
 | Constitution | Bonus Stamina | % Stamina Regen |
 | :----------- | :------------ | :-------------- |
+| 0-           | 0             | 2               |
 | 1            | 1             | 5               |
 | 2            | 2             | 8               |
 | 3            | 3             | 11              |
@@ -94,25 +97,28 @@ The classes receive Mana as follows:
 * **High:** Magus, Priest
 * **Extensive:** Sorcerer
 
-**Bonus Mana**
+**Bonus Mana and Mana Regeneration**
 
-| Governing Attribute* | Bonus Mana |
-| :----------- | :------------ |
-| 1            | 1             |
-| 2            | 2             |
-| 3            | 3             |
-| 4            | 6             |
-| 5            | 9             |
-| 6            | 14            |
-| 7            | 20            |
-| 8            | 27            |
-| 9            | 36            |
-| 10           | 41            |
-| 11           | 46            |
-| 12           | 54            |
-| 13           | 63            |
-| 14           | 67            |
-| 15+          | 74            |
+Characters receive bonus maximum Mana and regenerate a percentage of their maximum Mana based on the score of their class's governing attribute. Regeneration occurs at the start of each turn while in combat, and every 5 seconds out of combat. While out of combat, regeneration occurs at twice the rate presented here.
+
+| Governing Attribute* | Bonus Mana | % Mana Regen |
+| :----------- | :------------ | : --- |
+| 0-           | 0             | 1     |
+| 1            | 1             | 1.6   |
+| 2            | 2             | 2.2   |
+| 3            | 3             | 2.8   |
+| 4            | 6             | 3.4   |
+| 5            | 9             | 4     |
+| 6            | 14            | 4.6   |
+| 7            | 20            | 5.2   |
+| 8            | 27            | 5.8   |
+| 9            | 36            | 6.4   |
+| 10           | 41            | 7     |
+| 11           | 46            | 7.6   |
+| 12           | 54            | 8.2   |
+| 13           | 63            | 8.8   |
+| 14           | 67            | 9.4   |
+| 15+          | 74            | 10    |
 
  *The governing attributes for Mana are:
 * **Intelligence:** Archer, Berserker, [[Champion]], Magus, Ninja, Prowler, Warlock
