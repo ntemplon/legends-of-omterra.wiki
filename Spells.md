@@ -85,7 +85,7 @@ _Level:_ [[Magus]] 1
 
 _Cost:_ 1 Mana
 
-_Effect:_ As [[_Summon Dog_|Spells#summon dog]], but summons an extraplanar Hawk instead.
+_Effect:_ As _[[Summon Dog|Spells#summon dog]]_, but summons an extraplanar Hawk instead.
 
 ## Level 2
 
