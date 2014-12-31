@@ -101,24 +101,26 @@ The classes receive Mana as follows:
 
 Characters receive bonus maximum Mana and regenerate a percentage of their maximum Mana based on the score of their class's governing attribute. Regeneration occurs at the start of each turn while in combat, and every 5 seconds out of combat. While out of combat, regeneration occurs at twice the rate presented here.
 
+
 | Governing Attribute* | Bonus Mana | % Mana Regen |
 | :----------- | :------------ | : --- |
 | 0-           | 0             | 1     |
-| 1            | 1             | 1.6   |
-| 2            | 2             | 2.2   |
-| 3            | 3             | 2.8   |
-| 4            | 6             | 3.4   |
+| 1            | 1             | 1   |
+| 2            | 2             | 2   |
+| 3            | 3             | 2   |
+| 4            | 6             | 3   |
 | 5            | 9             | 4     |
-| 6            | 14            | 4.6   |
-| 7            | 20            | 5.2   |
-| 8            | 27            | 5.8   |
-| 9            | 36            | 6.4   |
+| 6            | 14            | 4   |
+| 7            | 20            | 5   |
+| 8            | 27            | 5   |
+| 9            | 36            | 6   |
 | 10           | 41            | 7     |
-| 11           | 46            | 7.6   |
-| 12           | 54            | 8.2   |
-| 13           | 63            | 8.8   |
-| 14           | 67            | 9.4   |
-| 15+          | 74            | 10    |
+| 11           | 46            | 7   |
+| 12           | 54            | 8   |
+| 13           | 63            | 8   |
+| 14           | 67            | 9   |
+| 15+          | 74            | 1    |
+
 
  *The governing attributes for Mana are:
 * **Intelligence:** Archer, Berserker, [[Champion]], Magus, Ninja, Prowler, Warlock
