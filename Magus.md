@@ -75,7 +75,7 @@ At level 20, a magus gains an additional ability based on his specialty school.
 * _Abjuration:_ 
 * _Elemancy:_ 
 * _Invocation:_ 
-* _Summoning:_ Summoned creatures gain +2 Constitution, Strength, and Dexterity (stacks with previous bonuses) and all DC's for the special abilities of summoned monsters are increased by 10.
+* _Summoning:_ Summoned creatures gain +2 Constitution, Strength, and Dexterity (stacks with previous bonuses) and all Difficulty Classes for the special abilities of summoned monsters are increased by 10.
 * _Transmutation:_ 
 
 ## Magus Spells
