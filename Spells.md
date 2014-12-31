@@ -50,6 +50,22 @@ _Cost:_ 1 Mana
 _Effect:_
 The caster leaps to a point within the range, ignoring collision along the way.  The effect can leap over cliffs, chasms, and walls, even when it might defy logic.
 
+### Mage Armor
+_Level:_ [[Magus]] 1
+
+_School:_ Abjuration [Force]
+
+_Range:_ 25 feet
+
+_Target:_ Single Entity
+
+_Duration:_ (2 * Spell Power) Rounds
+
+_Cost:_ 1 Mana
+
+_Effect:_
+The target's [[Armor Class|Attributes#armor class]] is increased by 20 for the duration of the spell.
+
 ### Magic Missile
 _Level:_ [[Magus]] 1
 
@@ -65,6 +81,24 @@ _Cost:_ 1 Mana per Missile
 
 _Effect:_
 A missile of force erupts from the caster's hand, dealing 3 points of damage.  For each 2 Spell Power above 1,an additional missile is cast (max 5 missiles at 9 Spell Power).
+
+### Shield, Minor
+_Level:_ [[Magus]] 1
+
+_School:_ Abjuration
+
+_Range:_ 25 feet
+
+_Target:_ Single Entity
+
+_Duration:_ (Spell Power) rounds
+
+_Cost:_ 1 Mana
+
+_Effect:_
+The target is shielded for 5 + Spell Power (maximum 10) health.  If the target takes damage during the duration, the damage is dealt to the shield first.  If the entire shield is consumed, the spell's effects end, and the remaining damage is dealt to the target normally.  If more than one _Shield_ spell is cast on the same target, the effects stack and the shields add, although each shield still expires separately.
+
+If the shield absorbs all the damage from a spell or attack, any additional effects (such as debuffs) are not applied to the target.
 
 ### Summon Dog
 _Level:_ [[Magus]] 1
