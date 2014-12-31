@@ -13,7 +13,7 @@ _Duration:_ Instantaneous
 
 _Save:_ Reflex Half
 
-_Cost:_ 1 Mana
+_Cost:_ 1 Mana + 1 Mana per 2 Spell Power (Max 3)
 
 _Effect:_
 Targets within the area take 2 * Spell Power fire damage (maximum 10).  Targets who succeed on their reflex save take half damage, rounded down (minimum 1).
