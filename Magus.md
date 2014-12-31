@@ -46,6 +46,28 @@ A magus can only prepare a certain number of spells at a time, given by the tabl
 ## Magus Spells
 **1st Level**
 
+_Invocation:_
+
+* [[Burning Hands|Spells#burning hands]]
+* [[Magic Missile|Spells#magic missile]]
+
+_Summoning:_
+
+* [[Summon Dog|Spells#summon dog]]
+* [[Summon Hawk|Spells#summon hawk]]
+
+_Abjuration:_
+
+* [[Mage Armor|Spells#mage armor]]
+* [[Minor Shield|Spells#shield minor]]
+
+_Transmutation:_
+
+* [[Jump|Spells#jump]]
+* [[Quicken|Spells#quicken]]
+
+_Elemancy:_
+* [[Enfeeblement|Spells#enfeeblement]]
 
 **2nd Level**
 
