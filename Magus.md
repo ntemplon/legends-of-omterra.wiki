@@ -30,7 +30,7 @@ Masters of magic, Magi use the power of the arcane to control the battlefield an
 
 ## Class Features
 **Resources:** 
-Magi gain 3 + CON [[Hit Points|Resources#Hit Points]] per level, and start with 8 + 2 * CON hit points at first level.  They gain [[Mana|Resources#Mana]] at a high rate, and [[Stamina|Resources#Stamina]] and [[Aether|Resources#Aether]] at a minimal rate.
+Magi gain 3 + CON [[Hit Points|Resources#Hit Points]] per level, and start with 8 + 2 * CON hit points at first level.  They gain [[Mana|Resources#mana]] at a high rate, and [[Stamina|Resources#Stamina]] and [[Aether|Resources#Aether]] at a minimal rate.
 
 **Skills:** 
 Magi gain 1 + INT skill points per level, and start with four times that amount at first level.  A Magus's class skills are [[Craft|Skills]], [[Diplomacy|Skills]], [[Perception|Skills]], [[Sense Motive|Skills]], [[Spellcraft|Skills]], and [[Use Magic Device|Skills]].
