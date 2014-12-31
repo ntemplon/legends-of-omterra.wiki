@@ -42,23 +42,23 @@ The classes receive Stamina as follows:
 
 **Bonus Stamina**
 
-| Constitution | Bonus Stamina |
-| :----------- | :------------ |
-| 1            | 1             |
-| 2            | 2             |
-| 3            | 3             |
-| 4            | 6             |
-| 5            | 9             |
-| 6            | 14            |
-| 7            | 20            |
-| 8            | 27            |
-| 9            | 36            |
-| 10           | 41            |
-| 11           | 46            |
-| 12           | 54            |
-| 13           | 63            |
-| 14           | 67            |
-| 15+          | 74            |
+| Constitution | Bonus Stamina | % Stamina Regen |
+| :----------- | :------------ | :-------------- |
+| 1            | 1             | 5               |
+| 2            | 2             | 8               |
+| 3            | 3             | 11              |
+| 4            | 6             | 14              |
+| 5            | 9             | 17              |
+| 6            | 14            | 21              |
+| 7            | 20            | 24              |
+| 8            | 27            | 27              |
+| 9            | 36            | 30              |
+| 10           | 41            | 34              |
+| 11           | 46            | 37              |
+| 12           | 54            | 40              |
+| 13           | 63            | 43              |
+| 14           | 67            | 46              |
+| 15+          | 74            | 50              |
 
 ### Mana
 Mana represents how much magical energy a character can channel, and is the primary resource for magical spells.  It regenerates slowly both in and out of combat, and therefore is usually managed on an encounter-by-encounter basis.  The tables below show how much Mana a character will receive.
