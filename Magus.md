@@ -30,29 +30,22 @@ Masters of magic, Magi use the power of the arcane to control the battlefield an
 
 ## Class Features
 **Resources:** 
-Champions gain 6 + CON [[Hit Points|Resources#Hit Points]] per level, and start with 20 + 2 * CON hit points at first level.  They gain [[Stamina|Resources#Stamina]] at a high rate, and [[Mana|Resources#Mana]] and [[Aether|Resources#Aether]] at a minimal rate.
+Magi gain 3 + CON [[Hit Points|Resources#Hit Points]] per level, and start with 8 + 2 * CON hit points at first level.  They gain [[Mana|Resources#Mana]] at a high rate, and [[Stamina|Resources#Stamina]] and [[Aether|Resources#Aether]] at a minimal rate.
 
 **Skills:** 
-Champions gain 0 + INT skill points per level, and start with four times that amount at first level.  A Champion's class skills are [[Intimidate|Skills]], [[Perception|Skills]], and [[Use Magic Device|Skills]].
+Magi gain 1 + INT skill points per level, and start with four times that amount at first level.  A Magus's class skills are [[Craft|Skills]], [[Diplomacy|Skills]], [[Perception|Skills]], [[Sense Motive|Skills]], [[Spellcraft|Skills]], and [[Use Magic Device|Skills]].
 
 **Weapon and Armor Proficiency:**
-Champions are proficient with [[swords|Weapons#Swords]], heavy armor, and shields.
+Magi are proficient with [[staffs|Weapons#Staffs]] and robes, but not with any kind of armor or shield.
 
-**Bonus Feats:**
-At 1st, 4th, 8th, 12th, 16th, and 20th level, Champions receive a bonus feat with no restrictions.
+**Spells:**
+Magi can use [[spells|Spells]] to help them defeat their enemies.  These are drawn from the [[Magus spell list|Magus#Magus Spells]], which can be found at the bottom of the page.  He can use any prepared spell at any time, provided that he has the resources for it.
 
-**Combat Maneuvers:**
-Champions can use [[combat maneuvers|Combat Maneuvers]] to help them defeat their enemies.  These are drawn from the [[Champion combat maneuver list|Champion#Champion Combat Maneuvers]], which can be found at the bottom of the page.  He can use any known combat maneuver at any time, provided that he has the resources for it.
+A magus can only prepare a certain number of spells at a time, given by the table above.  A magus knows all spells of any level for which he can prepare a spell, but which spells he prepares can be changed at a tavern (but not a rest shrine).
 
-A champion can only know a certain number of combat maneuvers at a time, given by the table above.  At the levels where the number of known combat maneuvers for a given level increases, a champion may select another combat maneuver from the list of the appropriate level.
-
-**Rallying Aura:**
-Starting at 2nd level, Champions exude an aura of confidence around them, driving them and their comrades to fight harder.  All allies within 30 feet gain an additional 5 attack bonus with all weapons.
-
-## Champion Combat Maneuvers
+## Magus Spells
 **1st Level**
-* [[Defensive Stance|Combat Maneuvers#Defensive Stance]]
-* [[Power Stance|Combat Maneuvers#Power Stance]]
+
 
 **2nd Level**
 
@@ -61,3 +54,18 @@ Starting at 2nd level, Champions exude an aura of confidence around them, drivin
 
 
 **4th Level**
+
+
+**5th Level**
+
+
+**6th Level**
+
+
+**7th Level**
+
+
+**8th Level**
+
+
+**9th Level**
