@@ -102,9 +102,9 @@ The classes receive Mana as follows:
 Characters receive bonus maximum Mana and regenerate a percentage of their maximum Mana based on the score of their class's governing attribute. Regeneration occurs at the start of each turn while in combat, and every 5 seconds out of combat. While out of combat, regeneration occurs at twice the rate presented here.
 
 
-| Governing Attribute* | Bonus Mana |
-| :----------- | :------------ |
-| 0-           | 0             |
+| Governing Attribute* | Bonus Mana | Mana Regen |
+| :----------- | :------------ | :----- |
+| 0-           | 0             | 0      |
 
 
 | 1            | 1             | 1.6   |
