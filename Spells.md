@@ -15,10 +15,24 @@ _Save:_ Reflex Half
 
 _Cost:_ 1 Mana
 
-_Type:_ Stance
-
 _Effect:_
 Targets within the area take 2 * Spell Power fire damage (maximum 10).  Targets who succeed on their reflex save take half damage, rounded down (minimum 1).
+
+### Cure Wounds, Minor
+_Level:_ Magus 1
+
+_School:_ Elemancy [Healing]
+
+_Range:_ 10 feet
+
+_Target:_ Single Creature
+
+_Duration:_ Instantaneous
+
+_Cost:_ 1 Mana
+
+_Effect:_
+The target regains health equal to 3 + Spell Power (maximum 8).  The target's health cannon be increased beyond its current maximum value using this spell.
 
 ## Level 2
 
