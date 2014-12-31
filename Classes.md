@@ -15,7 +15,7 @@ The classes in _Legends of Omterra_ are split into four main categories: Martial
 * Templar
 
 **Magical**
-* Magus
+* [[Magus]]
 * Priest
 * Sorcerer
 
