@@ -42,8 +42,17 @@ Base Attack Bonus is the extra damage dealt by martial weapons.  Base Attack Bon
 ### Armor Class (AC)
 Armor Class is the resistance to physical weapons, both melee and ranged.  Armor Class bonuses are provided through the character's Dexterity score, armor worn, and other items.
 
+### Fortitude (FORT)
+Fortitude is a character's resistance to physical threats other than weapons, such as poison.  Fortitude bonuses are provided through class levels, and a character's Fortitude score is increased by 5 for each point of Constitution.
+
+### Reflexes (REF)
+Reflexes is a character's ability to dodge threats, such as fireballs and spike traps.  Reflexes bonuses are provided through class levels, and a character's Reflexes score is increased by 5 for each point of Dexterity.
+
 ### Spell Power (SP)
 Spell Power governs the power of spells.  Each level in a spellcasting class grants one spell power, although bonuses can come from other areas, such as items.
 
 ### Spell Resistance (SR)
 Spell Resistance is the resistance to spells.  Spell Resistance comes from some items, and is an intrinsic property of many monsters.
+
+### Will (WIL)
+Will is a character's ability to resist mental attack, such as _Dominate_ spells.  Will bonuses are provided through class levels, and a character's Will score is increased by 5 for each point of Wisdom.
