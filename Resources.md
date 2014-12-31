@@ -35,7 +35,7 @@ Stamina represents how much a character can physically exert him or herself.  It
 | 20    | 16      | 48       | 78   | 100       |
 
 The classes receive Stamina as follows:
-* **Minimal:** Magus, Mindweaver, Priest, Shaman, Sorcerer
+* **Minimal:** [[Magus]], Mindweaver, Priest, Shaman, Sorcerer
 * **Moderate:** Archer, Ninja, Prowler, Warlock
 * **High:** [[Champion]], Templar
 * **Extensive:** Berserker
@@ -94,7 +94,7 @@ Mana represents how much magical energy a character can channel, and is the prim
 The classes receive Mana as follows:
 * **Minimal:** Archer, Berserker, [[Champion]], Ninja, Prowler, Warlock
 * **Moderate:** Mindweaver, Shaman, Templar
-* **High:** Magus, Priest
+* **High:** [[Magus]], Priest
 * **Extensive:** Sorcerer
 
 **Bonus Mana and Mana Regeneration**
@@ -121,7 +121,7 @@ Characters receive bonus maximum Mana and regenerate a percentage of their maxim
 | 15+          | 74            | 10    |
 
  *The governing attributes for Mana are:
-* **Intelligence:** Archer, Berserker, [[Champion]], Magus, Ninja, Prowler, Warlock
+* **Intelligence:** Archer, Berserker, [[Champion]], [[Magus]], Ninja, Prowler, Warlock
 * **Wisdom:** Priest, Shaman, Templar
 * **Charisma:** Mindweaver, Sorcerer
 
@@ -154,7 +154,7 @@ Aether represents how much metamagic energy a character access from the Aether, 
 | 20    | 48      | 144      | 232  | 249       |
 
 The classes receive Aether as follows:
-* **Minimal:** Archer, [[Champion]], Magus, Priest, Sorcerer, Templar
+* **Minimal:** Archer, [[Champion]], [[Magus]], Priest, Sorcerer, Templar
 * **Moderate:** Berserker, Ninja, Prowler
 * **High:** Shaman, Warlock
 * **Extensive:** Mindweaver
@@ -182,5 +182,5 @@ Characters receive bonus maximum Aether based on the score of their class's gove
 | 15+          | 220           |
 
  *The governing attributes for Aether are:
-* **Wisdom:** Archer, Berserker, [[Champion]], Magus, Priest, Shaman, Sorcerer, Templar
+* **Wisdom:** Archer, Berserker, [[Champion]], [[Magus]], Priest, Shaman, Sorcerer, Templar
 * **Charisma:** Mindweaver, Ninja, Prowler, Warlock
