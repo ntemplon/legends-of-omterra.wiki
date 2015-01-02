@@ -1,9 +1,24 @@
 #Feats
 
+### Great Fortitude
+_Prerequisites:_ None
+
+_Benefit:_ You gain +10 Fortitude.
+
 ### Improved Initiative
 _Prerequisites:_ None
 
 _Benefit:_ You gain a +4 bonus to your Initiative.
+
+### Iron Will
+_Prerequisites:_ None
+
+_Benefit:_ You gain +10 Will.
+
+### Lightning Reflexes
+_Prerequisites:_ None
+
+_Benefit:_ You gain +10 Reflexes.
 
 ### Spell Penetration
 _Prerequisites:_ None
