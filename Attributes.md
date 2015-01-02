@@ -9,7 +9,7 @@ Strength affects the damage dealt by weapons.  For each point of strength, the c
 A character's Strength does not govern any skills.
 
 ### Dexterity (DEX)
-Dexterity affects the ability of a character to dodge blows and damage dealt by ranged weapons.  Each point in dexterity increases the character's Armor Class and Attack Bonus for bows by 5.  Each point in dexterity also increases the character's reflex score by 5.
+Dexterity affects the ability of a character to dodge blows and damage dealt by ranged weapons.  Each point in dexterity increases the character's Armor Class and Attack Bonus for bows by 5.  Each point in dexterity also increases the character's reflex score by 5 and initiative score by 1.
 
 Each point of Dexterity increases the chance of success for Disable Device, Lockpicking, and Stealth by 5%.
 
@@ -44,6 +44,9 @@ Armor Class is the resistance to physical weapons, both melee and ranged.  Armor
 
 ### Fortitude (FORT)
 Fortitude is a character's resistance to physical threats other than weapons, such as poison.  Fortitude bonuses are provided through class levels, and a character's Fortitude score is increased by 5 for each point of Constitution.
+
+### Initiative (INIT)
+Initiative is a character's ability to respond quickly to combat, and determines the order in which characters take turns during combat.  The highest initiative score goes first.  Initiative is equal to the character's Dexterity score, but can also be increased by feats and other abilities.
 
 ### Reflexes (REF)
 Reflexes is a character's ability to dodge threats, such as fireballs and spike traps.  Reflexes bonuses are provided through class levels, and a character's Reflexes score is increased by 5 for each point of Dexterity.
