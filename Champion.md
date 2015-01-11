@@ -33,7 +33,7 @@ Heroes of their cities, castles, and villages, Champions server their cause on t
 Champions gain 6 + CON [[Health|Resources#health]] per level, and start with 20 + 2 * CON health at first level.  They gain [[Stamina|Resources#stamina]] at a high rate, and [[Mana|Resources#mana]] and [[Aether|Resources#aether]] at a minimal rate.
 
 **Skills:** 
-Champions gain 0 + INT skill points per level, and start with four times that amount at first level.  A Champion's class skills are [[Intimidate|Skills]], [[Perception|Skills]], and [[Use Magic Device|Skills]].
+Champions can select 0 + INT known skills, which must come from their list of class skills.  A Champion's class skills are [[Intimidate|Skills]], [[Perception|Skills]], and [[Use Magic Device|Skills]].
 
 **Weapon and Armor Proficiency:**
 Champions are proficient with [[swords|Weapons#swords]], heavy armor, and shields.
