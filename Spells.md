@@ -13,7 +13,7 @@ _Duration:_ Instantaneous
 
 _Save:_ Reflex Half
 
-_Cost:_ 1 Mana + 1 Mana per 2 Spell Power (Max 3)
+_Cost:_ 1 Mana
 
 _Effect:_
 Targets within the area take `Spell Power / 2` fire damage (maximum 10).  Targets who succeed on their reflex save take half damage, rounded down (minimum 1).
@@ -32,7 +32,7 @@ _Duration:_ Instantaneous
 _Cost:_ 1 Mana
 
 _Effect:_
-The target regains health equal to 3 + Spell Power (maximum 8).  The target's health cannon be increased beyond its current maximum value using this spell.
+The target regains health equal to `3 + Spell Power / 5` (maximum 8).  The target's health cannon be increased beyond its current maximum value using this spell.
 
 ### Enfeeblement
 _Level:_ [[Magus]] 1
@@ -43,7 +43,7 @@ _Range:_ 25 feet
 
 _Target:_ Single Entity
 
-_Duration:_ (5 * Spell Power) Rounds
+_Duration:_ `Spell Power` Rounds
 
 _Save:_ Fortitude Partial
 
@@ -77,7 +77,7 @@ _Range:_ 25 feet
 
 _Target:_ Single Entity
 
-_Duration:_ (2 * Spell Power) Rounds
+_Duration:_ `Spell Power / 2` Rounds
 
 _Cost:_ 1 Mana
 
@@ -109,12 +109,12 @@ _Range:_ 25 feet
 
 _Target:_ Single Entity
 
-_Duration:_ (Spell Power) rounds
+_Duration:_ `Spell Power / 5` rounds
 
 _Cost:_ 1 Mana
 
 _Effect:_
-The target is shielded for 5 + Spell Power (maximum 10) health.  If the target takes damage during the duration, the damage is dealt to the shield first.  If the entire shield is consumed, the spell's effects end, and the remaining damage is dealt to the target normally.  If more than one _Shield_ spell is cast on the same target, the effects stack and the shields add, although each shield still expires separately.
+The target is shielded for `5 + Spell Power / 5` (maximum 10) health.  If the target takes damage during the duration, the damage is dealt to the shield first.  If the entire shield is consumed, the spell's effects end, and the remaining damage is dealt to the target normally.  If more than one _Shield_ spell is cast on the same target, the effects stack and the shields add, although each shield still expires separately.
 
 If the shield absorbs all the damage from a spell or attack, any additional effects (such as debuffs) are not applied to the target.
 
@@ -125,7 +125,7 @@ _School:_ Summoning
 
 _Range:_ 25 feet
 
-_Duration:_ (Spell Power) Rounds
+_Duration:_ `Spell Power / 5` Rounds
 
 _Cost:_ 1 Mana
 
@@ -148,7 +148,7 @@ _Range:_ 25 feet
 
 _Target:_ Single Entity
 
-_Duration:_ (2 * Spell Power) Rounds
+_Duration:_ `Spell Power / 2` Rounds
 
 _Cost:_ 1 Mana
 
