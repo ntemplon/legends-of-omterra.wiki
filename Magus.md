@@ -30,10 +30,10 @@ Masters of magic, Magi use the power of the arcane to control the battlefield an
 
 ## Class Features
 **Resources:** 
-Magi gain 3 + CON [[Health|Resources#health]] per level, and start with 8 + 2 * CON helath at first level.  They gain [[Mana|Resources#mana]] at a high rate, and [[Stamina|Resources#stamina]] and [[Aether|Resources#aether]] at a minimal rate.
+Magi gain 3 + (CON / 5) [[Health|Resources#health]] per level, and start with 8 + 2 * (CON / 5) helath at first level.  They gain [[Mana|Resources#mana]] at a high rate, and [[Stamina|Resources#stamina]] and [[Aether|Resources#aether]] at a minimal rate.
 
 **Skills:** 
-Magi can select 1 + INT known [[skills|Skills]] from their class skills list.  A Magus's class skills are [[Craft|Skills]], [[Diplomacy|Skills]], [[Perception|Skills]], [[Sense Motive|Skills]], [[Spellcraft|Skills]], and [[Use Magic Device|Skills]].
+Magi can select 1 + (INT / 5) known [[skills|Skills]] from their class skills list.  A Magus's class skills are [[Craft|Skills]], [[Diplomacy|Skills]], [[Perception|Skills]], [[Sense Motive|Skills]], [[Spellcraft|Skills]], and [[Use Magic Device|Skills]].
 
 **Weapon and Armor Proficiency:**
 Magi are proficient with [[staffs|Weapons#staffs]] and robes, but not with any kind of armor or shield.
