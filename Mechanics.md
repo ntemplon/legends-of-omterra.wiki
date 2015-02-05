@@ -16,11 +16,9 @@ One action that a character can perform during his or her turn is to perform  a 
 `((100 + Attack Bonus) / (100 + Armor Class)) * Weapon Damage`
 
 ### Saves
-The effects of some spells, traps, etc. allow for a save (either Fortitude, Reflex, or Will).  A character's chance of succeeding on such a save is given by:
+The effects of some spells, traps, etc. allow for a save (either Fortitude, Reflex, or Will).  A character succeeds if:
 
-`100% + (Save Bonus - Difficulty Class)%`
-
-The maximum chance of success is 95%, and the minimum chance of success is 5%.
+`[50±15 (3σ)] > Difficulty Class - Save Bonus`
 
 ### Spells
 Many characters can cast spells by paying Mana or Aether, and these spells each follow their own mechanics.  However, Spell Resistance can reduce the damage.  The damage dealt by a spell is:
@@ -31,12 +29,6 @@ Many characters can cast spells by paying Mana or Aether, and these spells each 
 Out of combat, the game proceeds in real time, although it can be paused if playing single player.
 
 ### Skills
-When a skill is used, it to must check against a Difficulty Class.  The formula for the chance of success is:
+When a skill is used, it to must check against a Difficulty Class.  The skill attempt succeeds if:
 
-`100% + (Skill Bonus - Difficulty Class)%`
-
-Where
-
-`Skill Bonus = 5 * (Skill Points in Skill + Governing Attribute)`
-
-The maximum chance for success is 100%, and the minimum chance is 0%.
+`[50±15 (3σ)] > Difficulty Class - Skill Bonus`
