@@ -1,3 +1,12 @@
+# General
+
+### Random Numbers
+Random numbers are defined by a mean, a standard deviation, and a maximum number of deviations.  For example, the standard roll for skills and saves is denoted by:
+
+`[50±15 (3σ)]`
+
+Which indicates that the random number will have a mean of 50, a standard deviation of 15, and no value produced will be more than 3 standard deviations (45) away from the mean.  This is equivalent to a normal distribution from 5 to 95.
+
 # Combat
 Combat in _Legends of Omterra_ is turn-based.
 
