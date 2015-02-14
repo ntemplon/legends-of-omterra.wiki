@@ -47,21 +47,21 @@ Characters receive bonus maximum stamina and regenerate a percentage of their ma
 | Constitution | Bonus Stamina | % Stamina Regen |
 | :----------- | :------------ | :-------------- |
 | 0-           | 0             | 2               |
-| 1            | 1             | 5               |
-| 2            | 2             | 8               |
-| 3            | 3             | 11              |
-| 4            | 6             | 14              |
-| 5            | 9             | 17              |
-| 6            | 14            | 21              |
-| 7            | 20            | 24              |
-| 8            | 27            | 27              |
-| 9            | 36            | 30              |
-| 10           | 41            | 34              |
-| 11           | 46            | 37              |
-| 12           | 54            | 40              |
-| 13           | 63            | 43              |
-| 14           | 67            | 46              |
-| 15+          | 74            | 50              |
+| 5            | 1             | 5               |
+| 10           | 2             | 8               |
+| 15           | 3             | 11              |
+| 20           | 6             | 14              |
+| 25           | 9             | 17              |
+| 30           | 14            | 21              |
+| 35           | 20            | 24              |
+| 40           | 27            | 27              |
+| 45           | 36            | 30              |
+| 50           | 41            | 34              |
+| 55           | 46            | 37              |
+| 60           | 54            | 40              |
+| 65           | 63            | 43              |
+| 70           | 67            | 46              |
+| 75+          | 74            | 50              |
 
 ### Mana
 Mana represents how much magical energy a character can channel, and is the primary resource for magical spells.  It regenerates slowly both in and out of combat, and therefore is usually managed on an encounter-by-encounter basis.  The tables below show how much Mana a character will receive.
@@ -104,21 +104,21 @@ Characters receive bonus maximum Mana and regenerate a percentage of their maxim
 | Governing Attribute* | Bonus Mana | % Mana Regen |
 | :----------- | :------------ | :----- |
 | 0-           | 0             | 0      |
-| 1            | 1             | 1.6   |
-| 2            | 2             | 2.2   |
-| 3            | 3             | 2.8   |
-| 4            | 6             | 3.4   |
-| 5            | 9             | 4     |
-| 6            | 14            | 4.6   |
-| 7            | 20            | 5.2   |
-| 8            | 27            | 5.8   |
-| 9            | 36            | 6.4   |
-| 10           | 41            | 7     |
-| 11           | 46            | 7.6   |
-| 12           | 54            | 8.2   |
-| 13           | 63            | 8.8   |
-| 14           | 67            | 9.4   |
-| 15+          | 74            | 10    |
+| 5            | 1             | 1.6   |
+| 10           | 2             | 2.2   |
+| 15           | 3             | 2.8   |
+| 20           | 6             | 3.4   |
+| 25           | 9             | 4     |
+| 30           | 14            | 4.6   |
+| 35           | 20            | 5.2   |
+| 40           | 27            | 5.8   |
+| 45           | 36            | 6.4   |
+| 50           | 41            | 7     |
+| 55           | 46            | 7.6   |
+| 60           | 54            | 8.2   |
+| 65           | 63            | 8.8   |
+| 70           | 67            | 9.4   |
+| 75+          | 74            | 10    |
 
  *The governing attributes for Mana are:
 * **Intelligence:** Archer, Berserker, [[Champion]], [[Magus]], Ninja, Prowler, Warlock
@@ -165,21 +165,21 @@ Characters receive bonus maximum Aether based on the score of their class's gove
 
 | Governing Attribute* | Bonus Aether |
 | :----------- | :------------ |
-| 1            | 1             |
-| 2            | 4             |
-| 3            | 9             |
-| 4            | 16            |
-| 5            | 26            |
-| 6            | 40            |
-| 7            | 58            |
-| 8            | 80            |
-| 9            | 107           |
-| 10           | 121           |
-| 11           | 136           |
-| 12           | 161           |
-| 13           | 188           |
-| 14           | 200           |
-| 15+          | 220           |
+| 5            | 1             |
+| 10           | 4             |
+| 15           | 9             |
+| 20           | 16            |
+| 25           | 26            |
+| 30           | 40            |
+| 35           | 58            |
+| 40           | 80            |
+| 45           | 107           |
+| 50           | 121           |
+| 55           | 136           |
+| 60           | 161           |
+| 65           | 188           |
+| 70           | 200           |
+| 75+          | 220           |
 
  *The governing attributes for Aether are:
 * **Wisdom:** Archer, Berserker, [[Champion]], [[Magus]], Priest, Shaman, Sorcerer, Templar
