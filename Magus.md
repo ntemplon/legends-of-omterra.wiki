@@ -102,6 +102,7 @@ _Transmutation:_
 * [[Quicken|Spells#quicken]]
 
 _Elemancy:_
+* [[Drain|Spells#drain]]
 * [[Enfeeblement|Spells#enfeeblement]]
 
 **2nd Level**
