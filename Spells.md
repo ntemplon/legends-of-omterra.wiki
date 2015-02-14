@@ -195,4 +195,6 @@ A _gravity well_ springs into existence at the target square, pulling all entiti
 
 Entities who fail the reflex save become trapped in the gravity well.  Trapped entities are allowed no action except for a single Reflex Save per round to escape the well.  If they escape, they are placed at the nearest open square.  When the effect ends, all creatures still trapped are randomly place around the source location, in order of closest unoccupied square.
 
+Targets trapped inside the well cannot be targeted by spells or other abilities, but area of effect spells that include the gravity well in their area deal damage to all entities trapped inside, who also fail any reflex save they may have been allowed.
+
 ## Level 9
