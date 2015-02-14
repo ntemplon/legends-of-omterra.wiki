@@ -48,11 +48,11 @@ A magus must specialize in one of the five schools of arcane magic: Abjuration, 
 
 **Improved Specialist:** 
 At level 5, a magus gains an additional ability based on his specialty school.
-* _Abjuration:_ 
-* _Elemancy:_ 
-* _Invocation:_ 
+* _Abjuration:_ Targets of Abjuration spells gain a movement speed boost of 5 feet / round for the duration of the spell.
+* _Elemancy:_ Targets of debuffing Elemency spells deal 10% reduced damage with weapons and spells for one round.
+* _Invocation:_ After casting a spell that deals elemental damage, the caster gains 25% resistance to any elemental damage type dealt by the spell for a number of rounds equal to the spell's level.
 * _Summoning:_ The duration of summoning spells is doubled.
-* _Transmutation:_ 
+* _Transmutation:_ You permanently gain 5 feet / round of additional movement speed.
 
 **Focused Specialist:** 
 At level 10, a magus gains an additional ability based on his specialty school.
@@ -81,6 +81,16 @@ At level 20, a magus gains an additional ability based on his specialty school.
 ## Magus Spells
 **1st Level**
 
+_Abjuration:_
+
+* [[Mage Armor|Spells#mage armor]]
+* [[Minor Shield|Spells#shield minor]]
+
+_Elemancy:_
+
+* [[Drain|Spells#drain]]
+* [[Enfeeblement|Spells#enfeeblement]]
+
 _Invocation:_
 
 * [[Burning Hands|Spells#burning hands]]
@@ -91,19 +101,10 @@ _Summoning:_
 * [[Summon Dog|Spells#summon dog]]
 * [[Summon Hawk|Spells#summon hawk]]
 
-_Abjuration:_
-
-* [[Mage Armor|Spells#mage armor]]
-* [[Minor Shield|Spells#shield minor]]
-
 _Transmutation:_
 
 * [[Jump|Spells#jump]]
 * [[Quicken|Spells#quicken]]
-
-_Elemancy:_
-* [[Drain|Spells#drain]]
-* [[Enfeeblement|Spells#enfeeblement]]
 
 **2nd Level**
 
