@@ -59,7 +59,7 @@ At level 10, a magus gains an additional ability based on his specialty school.
 * _Abjuration:_ 
 * _Elemancy:_ 
 * _Invocation:_ 
-* _Summoning:_ Summoned creatures gain +1 Constitution.
+* _Summoning:_ Summoned creatures gain +5 Constitution.
 * _Transmutation:_ 
 
 **Expert Specialist:** 
@@ -67,7 +67,7 @@ At level 15, a magus gains an additional ability based on his specialty school.
 * _Abjuration:_ 
 * _Elemancy:_ 
 * _Invocation:_ 
-* _Summoning:_ Summoned Creatures gain +1 Strength and Dexterity
+* _Summoning:_ Summoned Creatures gain +5 Strength and Dexterity
 * _Transmutation:_ 
 
 **Master Specialist:** 
@@ -75,7 +75,7 @@ At level 20, a magus gains an additional ability based on his specialty school.
 * _Abjuration:_ 
 * _Elemancy:_ 
 * _Invocation:_ 
-* _Summoning:_ Summoned creatures gain +2 Constitution, Strength, and Dexterity (stacks with previous bonuses) and all Difficulty Classes for the special abilities of summoned monsters are increased by 10.
+* _Summoning:_ Summoned creatures gain +10 Constitution, Strength, and Dexterity (stacks with previous bonuses) and all Difficulty Classes for the special abilities of summoned monsters are increased by 10.
 * _Transmutation:_ 
 
 ## Magus Spells
