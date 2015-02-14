@@ -34,6 +34,25 @@ _Cost:_ 1 Mana
 _Effect:_
 The target regains health equal to `3 + Spell Power / 5` (maximum 8).  The target's health cannon be increased beyond its current maximum value using this spell.
 
+### Drain
+
+_Level:_ [[Magus]] 1
+
+_School:_ Elemancy
+
+_Range:_ 15 feet
+
+_Target:_ Single Entity
+
+_Duration:_ Instantaneous
+
+_Save:_ Fortitude Negates
+
+_Cost:_ `Spell Power / 5 (Max 5)` Mana
+
+_Effect:_
+The target loses `Spell Power / 5 (Max 5)` Health, and the caster regains the same amount.  If the target succeeds on a Fortitude Save, the effect is negated.
+
 ### Enfeeblement
 _Level:_ [[Magus]] 1
 
