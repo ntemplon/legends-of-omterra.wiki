@@ -35,4 +35,4 @@ _Prerequisites:_ None
 
 _Benefit:_ Your attack bonus increases by `5 + Level / 5`.
 
-_Notes:_ In-game effect not current.
+_Notes:_ In-game effect not tested.
