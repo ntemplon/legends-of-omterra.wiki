@@ -1,5 +1,4 @@
 # Skills
-At 1st level, each character chooses a number of known skills, depending on his class and intelligence score.  A character's chance of success with a known skill is increased by (5 * Level) + 15.
 
 * **Bluff:** Decreases the chance that you will be caught lying.
 * **Craft:** Increases the quality of items crafted.
