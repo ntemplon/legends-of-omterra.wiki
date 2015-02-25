@@ -33,4 +33,4 @@ _Benefit:_ Your spells ignore 20 of their targets' Spell Resistance (does not st
 ### Weapon Focus
 _Prerequisites:_ None
 
-_Benefit:_ Your attack bonus increases by 10.
+_Benefit:_ Your attack bonus increases by `5 + Level / 5`.
