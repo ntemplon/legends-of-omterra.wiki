@@ -34,3 +34,5 @@ _Benefit:_ Your spells ignore 20 of their targets' Spell Resistance (does not st
 _Prerequisites:_ None
 
 _Benefit:_ Your attack bonus increases by `5 + Level / 5`.
+
+_Notes:_ In-game effect not current.
