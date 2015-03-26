@@ -17,7 +17,7 @@ Switching stances does not end your turn.  A character can only have once stance
 ### Lunge
 _Level:_ 1
 
-_Cost:_ 30 Stamina
+_Cost:_ 5 Stamina
 
 _Type:_ Cast
 
