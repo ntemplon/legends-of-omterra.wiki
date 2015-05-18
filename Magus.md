@@ -72,11 +72,11 @@ At level 15, a magus gains an additional ability based on his specialty school.
 
 **Master Specialist:** 
 At level 20, a magus gains an additional ability based on his specialty school.
-* _Abjuration:_ 
-* _Elemancy:_ 
-* _Invocation:_ 
+* _Abjuration:_ If the Magus would die from a damage source and his current mana is larger than the damage received, he instead loses mana equal to the damage dealt.
+* _Elemancy:_ Each time you cast a spell, you regain hit points equal to the spell's level.
+* _Invocation:_ Area of Effect spells cannot damage teammates.
 * _Summoning:_ Summoned creatures gain +10 Constitution, Strength, and Dexterity (stacks with previous bonuses) and all Difficulty Classes for the special abilities of summoned monsters are increased by 10.
-* _Transmutation:_ 
+* _Transmutation:_ Any transmutation spell cast on an ally also casts on the caster for no additional cost.
 
 ## Magus Spells
 **1st Level**
