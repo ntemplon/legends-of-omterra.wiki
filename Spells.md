@@ -69,7 +69,7 @@ _Save:_ Fortitude Partial
 _Cost:_ 1 Mana
 
 _Effect:_
-The target's strength is reduced by 2.  If the target succeeds on a Fortitude save, the target's strength is only decreased by 1.
+The target's strength is reduced by 10.  If the target succeeds on a Fortitude save, the target's strength is only decreased by 5.
 
 ### Jump
 _Level:_ [[Magus]] 1
