@@ -165,6 +165,7 @@ Characters receive bonus maximum Aether based on the score of their class's gove
 
 | Governing Attribute* | Bonus Aether |
 | :----------- | :------------ |
+| 0-           | 0             |
 | 5            | 1             |
 | 10           | 4             |
 | 15           | 9             |
